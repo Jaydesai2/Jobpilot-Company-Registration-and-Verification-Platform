@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "lucide-react": "^0.545.0",
+    "react-hook-form": "^7.65.0",
+    "react-hot-toast": "^2.6.0",
+    "react-redux": "^9.2.0"
+  }
+}

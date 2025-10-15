@@ -1,0 +1,18 @@
+{
+  "folders": [
+    {
+      "path": "./client"
+    },
+    {
+      "path": "./server"
+    }
+  ],
+  "settings": {
+    "typescript.preferences.includePackageJsonAutoImports": "on",
+    "typescript.suggest.autoImports": true,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "typescript.preferences.includeCompletionsForModuleExports": true,
+    "typescript.preferences.includeCompletionsWithSnippetText": true,
+    "typescript.workspaceSymbols.scope": "allOpenProjects"
+  }
+}
